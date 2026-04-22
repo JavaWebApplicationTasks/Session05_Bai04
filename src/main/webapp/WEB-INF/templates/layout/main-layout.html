@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title layout:title-pattern="$CONTENT_TITLE - $LAYOUT_TITLE">Nhà hàng RK</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background-color: #343a40; color: white; padding: 15px 30px; text-align: center; }
+        footer { background-color: #f8f9fa; color: #6c757d; text-align: center; padding: 15px; margin-top: 30px; border-top: 1px solid #dee2e6; }
+        .container { padding: 20px 40px; min-height: 400px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍽️ RK Restaurant System</h1>
+    <p>Hệ thống quản lý thực đơn chuyên nghiệp</p>
+</header>
+
+<div class="container" layout:fragment="content">
+    <p>Đang tải nội dung...</p>
+</div>
+
+<footer>
+    <p>&copy; 2026 RK Education. Hệ thống quản lý nội bộ.</p>
+</footer>
+
+</body>
+</html>
